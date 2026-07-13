@@ -1,0 +1,8 @@
+{
+  "name": "rclone-cloud-commander",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --check js/app.js && node tests/contracts.mjs && node tests/installer-contracts.mjs"
+  }
+}

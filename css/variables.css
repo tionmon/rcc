@@ -1,0 +1,145 @@
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --color-background: #f5f7fa;
+  --color-surface: #ffffff;
+  --color-surface-raised: #ffffff;
+  --color-surface-subtle: #f8fafc;
+  --color-surface-hover: #f1f5f9;
+  --color-foreground: #172033;
+  --color-foreground-strong: #0b1220;
+  --color-muted: #5e6b7d;
+  --color-muted-strong: #445166;
+  --color-border: #dce3ec;
+  --color-border-strong: #c5cfdb;
+
+  --color-primary: #1769e0;
+  --color-primary-hover: #1059c5;
+  --color-primary-active: #0d4ca8;
+  --color-on-primary: #ffffff;
+  --color-primary-soft: #eaf2ff;
+  --color-primary-border: #b9d2f8;
+
+  --color-accent: #087f5b;
+  --color-accent-hover: #066a4c;
+  --color-accent-soft: #e8f7f1;
+  --color-success: #087f5b;
+  --color-success-soft: #e8f7f1;
+  --color-warning: #a55b00;
+  --color-warning-soft: #fff4df;
+  --color-danger: #c92a2a;
+  --color-danger-hover: #ad2020;
+  --color-danger-soft: #fff0f0;
+  --color-on-danger: #ffffff;
+  --color-info: #1260a8;
+  --color-info-soft: #eaf4ff;
+
+  --color-scrim: rgba(8, 15, 28, 0.5);
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.14);
+  --focus-ring: 0 0 0 3px rgba(23, 105, 224, 0.24);
+
+  --chart-grid: #e7edf4;
+  --chart-line: #1769e0;
+  --chart-area: rgba(23, 105, 224, 0.12);
+  --code-background: #101827;
+  --code-foreground: #dbe7f5;
+  --sidebar-background: #ffffff;
+  --header-background: rgba(255, 255, 255, 0.94);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-background: #0d1420;
+  --color-surface: #151e2c;
+  --color-surface-raised: #192434;
+  --color-surface-subtle: #111a27;
+  --color-surface-hover: #202c3d;
+  --color-foreground: #e7edf5;
+  --color-foreground-strong: #ffffff;
+  --color-muted: #aeb9c8;
+  --color-muted-strong: #c8d1dc;
+  --color-border: #2c394b;
+  --color-border-strong: #405069;
+
+  --color-primary: #67a4ff;
+  --color-primary-hover: #82b5ff;
+  --color-primary-active: #a0c6ff;
+  --color-on-primary: #071529;
+  --color-primary-soft: #152b4c;
+  --color-primary-border: #315b92;
+
+  --color-accent: #63d6ad;
+  --color-accent-hover: #82e0bd;
+  --color-accent-soft: #14352e;
+  --color-success: #63d6ad;
+  --color-success-soft: #14352e;
+  --color-warning: #ffc266;
+  --color-warning-soft: #3f2b12;
+  --color-danger: #ff8585;
+  --color-danger-hover: #ffa1a1;
+  --color-danger-soft: #421f25;
+  --color-on-danger: #101827;
+  --color-info: #7dbdff;
+  --color-info-soft: #16324f;
+
+  --color-scrim: rgba(0, 0, 0, 0.62);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.22);
+  --shadow-sm: 0 3px 10px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 16px 34px rgba(0, 0, 0, 0.4);
+  --focus-ring: 0 0 0 3px rgba(103, 164, 255, 0.32);
+
+  --chart-grid: #2b394b;
+  --chart-line: #67a4ff;
+  --chart-area: rgba(103, 164, 255, 0.13);
+  --code-background: #080d15;
+  --code-foreground: #d7e5f5;
+  --sidebar-background: #111a27;
+  --header-background: rgba(13, 20, 32, 0.94);
+}
+
+:root {
+  --font-sans: "Segoe UI", "Noto Sans SC", "Microsoft YaHei UI", Arial, sans-serif;
+  --font-mono: "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 999px;
+
+  --sidebar-width: 248px;
+  --sidebar-collapsed-width: 76px;
+  --header-height: 68px;
+  --content-max: 1600px;
+
+  --duration-fast: 150ms;
+  --duration-normal: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  --z-base: 0;
+  --z-sticky: 20;
+  --z-dropdown: 40;
+  --z-sidebar: 60;
+  --z-modal: 100;
+  --z-toast: 120;
+}
